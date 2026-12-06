@@ -1,0 +1,24 @@
+{
+  "defaultServer": "panel1",
+  "servers": {
+    "panel1": {
+      "transport": "api",
+      "url": "https://panel1.example.com:8083",
+      "accessKey": "env:PANEL1_ACCESS_KEY",
+      "secretKey": "env:PANEL1_SECRET_KEY",
+      "mode": "readonly",
+      "protectAdmin": true
+    },
+    "panel2": {
+      "transport": "ssh",
+      "host": "panel2.example.com",
+      "user": "hestia-mcp",
+      "port": 22,
+      "useSudo": true,
+      "strictHostKeyChecking": "yes",
+      "mode": "write",
+      "protectAdmin": true,
+      "deniedUsers": ["root"]
+    }
+  }
+}

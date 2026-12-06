@@ -1,0 +1,36 @@
+{
+  "name": "hestiacp-mcp",
+  "version": "0.1.0",
+  "description": "Lightweight, native, multi-server MCP server for HestiaCP using official CLI (v-*) commands over REST API or SSH",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/tokelove/hestiacp-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tokelove/hestiacp-mcp.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "main": "./dist/index.js",
+  "bin": {
+    "hestiacp-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
